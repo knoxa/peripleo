@@ -19,6 +19,21 @@
             }
         },
         {
+            "@id": "N65579A",
+            "type": "Feature",
+            "properties": {
+                "title": "Blenheim (1704)",
+                "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    10.1,
+                    48.645
+                ]
+            }
+        },
+        {
             "@id": "N65601",
             "type": "Feature",
             "properties": {
