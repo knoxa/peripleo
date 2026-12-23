@@ -11,14 +11,18 @@
                 "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim"
             },
             "geometry": {
-				"type": "MultiPoint",
-				 "coordinates": [
-					[-0.12711,
-					51.4963]
-					[10.6,
-					48.645]
-				]
-			}
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        -0.12711,
+                        51.4963
+                    ],
+                    [
+                        10.6,
+                        48.645
+                    ]
+                ]
+            }
         },
         {
             "@id": "N65601",
