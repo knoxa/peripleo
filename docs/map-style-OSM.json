@@ -11,6 +11,7 @@
         {
             "id": "background",
             "type": "background",
+			"language": "en",
             "paint": {
                 "background-color": {
                     "stops": [
