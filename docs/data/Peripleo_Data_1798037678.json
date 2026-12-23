@@ -1,0 +1,188 @@
+{
+    "data": [
+        {
+            "label": "Blenheim (1704)",
+            "longitude": 10.6,
+            "latitude": 48.645,
+            "url": "http://dbpedia.org/resource/Battle_of_Blenheim",
+            "id": "N65579",
+            "uuid": "e7f10a9b-4651-4b86-9458-d091ce447e00",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/e7f10a9b-4651-4b86-9458-d091ce447e00"
+        },
+        {
+            "label": "Blenheim (1704)",
+            "longitude": -0.12711,
+            "latitude": 51.4963,
+            "url": "http://dbpedia.org/resource/Battle_of_Blenheim",
+            "id": "N65579",
+            "uuid": "11051d75-00f4-4f36-b058-0d109243fd6f",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/11051d75-00f4-4f36-b058-0d109243fd6f"
+        },
+        {
+            "label": "Ramillies (1706)",
+            "longitude": 4.9128,
+            "latitude": 50.6386,
+            "url": "http://dbpedia.org/resource/Battle_of_Ramillies",
+            "id": "N65601",
+            "uuid": "c8ffc331-e99b-4d0b-80f7-09cc8be93ba3",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/c8ffc331-e99b-4d0b-80f7-09cc8be93ba3"
+        },
+        {
+            "label": "Oudenaarde (1708)",
+            "longitude": 3.62,
+            "latitude": 50.8796,
+            "url": "http://dbpedia.org/resource/Battle_of_Oudenarde",
+            "id": "N65623",
+            "uuid": "8acded09-7a82-4ec1-b64c-1be67bc757c3",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/8acded09-7a82-4ec1-b64c-1be67bc757c3"
+        },
+        {
+            "label": "Malplaquet (1709)",
+            "longitude": 3.87639,
+            "latitude": 50.336100000000009,
+            "url": "http://dbpedia.org/resource/Battle_of_Malplaquet",
+            "id": "N65645",
+            "uuid": "175fff8f-3900-46f3-b395-3680c6fd06da",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/175fff8f-3900-46f3-b395-3680c6fd06da"
+        },
+        {
+            "label": "Dettingen (1743)",
+            "longitude": 9.018333,
+            "latitude": 50.048889,
+            "url": "http://dbpedia.org/resource/Battle_of_Dettingen",
+            "id": "N65667",
+            "uuid": "50a9dddb-3202-4260-82da-f5c2a6aecc31",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/50a9dddb-3202-4260-82da-f5c2a6aecc31"
+        },
+        {
+            "label": "Minden (1759)",
+            "longitude": 8.9160539,
+            "latitude": 52.2923549,
+            "url": "http://dbpedia.org/resource/Battle_of_Minden",
+            "id": "N65689",
+            "uuid": "5aac64f7-4723-4f75-b3a4-6e85e1f3909a",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/5aac64f7-4723-4f75-b3a4-6e85e1f3909a"
+        },
+        {
+            "label": "Belle Isle (1761)",
+            "longitude": -3.1668,
+            "latitude": 47.3321,
+            "url": "http://dbpedia.org/resource/Capture_of_Belle_Île",
+            "id": "N65711",
+            "uuid": "f80a0c6e-3d55-412c-a361-020a688b6db2",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/f80a0c6e-3d55-412c-a361-020a688b6db2"
+        },
+        {
+            "label": "Tournay (1794)",
+            "longitude": 3.379139,
+            "latitude": 50.6127324,
+            "url": "http://dbpedia.org/resource/Battle_of_Tournay_(1794)",
+            "id": "N65733",
+            "uuid": "c38a2a90-a2b2-46c5-a507-292b2d66c121",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/c38a2a90-a2b2-46c5-a507-292b2d66c121"
+        },
+        {
+            "label": "Barrosa (1811)",
+            "longitude": -6.1765,
+            "latitude": 36.3719,
+            "url": "http://dbpedia.org/resource/Battle_of_Barrosa",
+            "id": "N65755",
+            "uuid": "13aab197-562c-4bd5-a398-900fe4801a35",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/13aab197-562c-4bd5-a398-900fe4801a35"
+        },
+        {
+            "label": "Taku Forts (1860)",
+            "longitude": 117.7098707,
+            "latitude": 38.9771158,
+            "url": "http://dbpedia.org/resource/Battle_of_Taku_Forts_(1860)",
+            "id": "N65777",
+            "uuid": "f4d71c39-a5cb-4ec5-8da8-b6b103577976",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/f4d71c39-a5cb-4ec5-8da8-b6b103577976"
+        },
+        {
+            "label": "Pekin (1860)",
+            "longitude": 116.61454358449269,
+            "latitude": 39.906604445065909,
+            "url": "http://dbpedia.org/resource/Battle_of_Palikaor",
+            "id": "N65799",
+            "uuid": "1040128e-32ed-400f-a13d-92f7c52a1adc",
+            "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f/1040128e-32ed-400f-a13d-92f7c52a1adc"
+        }
+    ],
+    "errors": [
+    ],
+    "meta": {
+        "delimiter": ",",
+        "linebreak": "\r",
+        "aborted": false,
+        "truncated": false,
+        "cursor": 1128,
+        "fields": [
+            "label",
+            "longitude",
+            "latitude",
+            "url",
+            "id"
+        ],
+        "filename": "places.csv",
+        "selections": [
+            {
+                "id": "assignment_0",
+                "value": "2"
+            },
+            {
+                "id": "assignment_1",
+                "value": "5"
+            },
+            {
+                "id": "assignment_2",
+                "value": "6"
+            },
+            {
+                "id": "assignment_3",
+                "value": "3"
+            },
+            {
+                "id": "assignment_4",
+                "value": "1"
+            },
+            {
+                "id": "_name",
+                "value": "places"
+            },
+            {
+                "id": "_description",
+                "value": "A few places for testing purposes"
+            },
+            {
+                "id": "_creators",
+                "value": ""
+            },
+            {
+                "id": "_id",
+                "value": "places"
+            },
+            {
+                "id": "_baseURL",
+                "value": ""
+            },
+            {
+                "id": "CRS",
+                "value": "WGS84"
+            },
+            {
+                "id": "_obfuscation",
+                "value": ""
+            },
+            {
+                "id": "geocodeFieldSelector",
+                "value": ""
+            },
+            {
+                "id": "ccodeSelector",
+                "value": "GB"
+            }
+        ]
+    },
+    "@id": "https://w3id.org/locolligo/457cb1e5-d34a-4cd2-9177-9a3ba5c8624f"
+}
