@@ -11,7 +11,6 @@
         {
             "id": "background",
             "type": "background",
-			"language": "en",
             "paint": {
                 "background-color": {
                     "stops": [
@@ -35,6 +34,7 @@
             "id": "Open-Street-Map",
             "type": "raster",
             "source": "Open-Street-Map",
+			"language": "en",
             "minzoom": 0,
             "maxzoom": 22
         }
