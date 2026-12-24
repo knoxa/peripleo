@@ -31,8 +31,21 @@
                     10.1,
                     48.645
                 ]
-            }
-        },
+            },
+			"depictions": [
+				{
+                    "@id": "https://www.royalhampshireregiment.org/wp-content/uploads/2016/10/The-Battle-of-Blenheim.jpg",
+                    "title": "The Battle of Blenheim, 1704"
+				}
+			],
+             "descriptions": [
+              {
+                    "@id": "https://en.wikipedia.org/wiki/Battle_of_Hastings_reenactment",
+                    "value": "The Battle of Blenheim fought on August 13, 1704 was one of the turning points of the War of the Spanish Succession (1701-14), saving Vienna from the Franco-Bavarian army and preventing the collapse of the Grand Alliance.",
+                    "lang": "en"
+                }
+            ]
+       },
         {
             "@id": "N65601",
             "type": "Feature",
