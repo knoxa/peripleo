@@ -1,6 +1,7 @@
 {
     "id": "Peripleo",
     "name": "Peripleo",
+	"language": "global",
     "zoom": 9,
     "pitch": 0,
     "center": [
